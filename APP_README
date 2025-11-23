@@ -1,0 +1,12 @@
+cyberhealth-codex/
+  backend/
+    app/
+      __init__.py
+      database.py
+      models.py
+      schemas.py
+      crud.py
+      seed_data.py
+      main.py
+    requirements.txt
+  README.md
